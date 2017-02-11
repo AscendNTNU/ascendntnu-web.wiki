@@ -1,4 +1,4 @@
-The project is built with node.js in backend and react in frontend.
+The project is built with node.js in the backend and react in the frontend.
 
 # Structure
 
@@ -16,9 +16,23 @@ Let's go through the structure:
 
 The API is static and built when the node server (server.js) starts. It will find .yml-files in the data/-folder and generate .json files for the public to read.
 
-#### More details (Can also read server.js):
+#### More details (also possible to analyze from server.js):
 
 The server goes through the data/-folder and finds files matching the groups; `history`, `members` and `sponsors`. Each of the groups has a year starting from 2016. It is possible to change the years to check in server.js. The server will now find `history.2016.yml` and parse it to `/api/v1/history/2016` in JSON-format.
+
+#### Sections given by the API
+
+More sections may be provided for further development, but currently, these exists:
+ - history
+ - members
+ - sponsors
+
+To add section you will need to add .yml-files with a section name. It does not need each year specified. The format is:
+`/data/{section}.{year}.yml`
+
+Finishing up you will need to add a section to `server.js` where the others are specified (currently close to bottom).
+
+#### Queries to the API
 
 Finding data from each section for every year:
 ```
