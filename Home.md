@@ -47,6 +47,26 @@ GET /api/v1/{section}/{year}
 
 ## App
 
+This is the application. All the files from this folder are bundled into `dist/bundle.js` with webpack with entry point in `app/index.tsx`. The entry point is the start of the app where all the routing is happening.
+
+#### Routes:
+
+```
+/\* => App {
+  / => FrontPage
+  /blog => BlogPage
+  /blog/tags(/:tags) => BlogPage
+  /blog/:post => BlogPage
+  /drones => DronePage
+  /team => TeamPage
+  /team/:year => TeamPage
+  /join => JoinPage
+  /sponsors => SponsorPage
+  /sponsors/:year => SponsorPage
+  /about => AboutPage
+}
+```
+
 ## Data
 
 ## Images
