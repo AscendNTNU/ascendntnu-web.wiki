@@ -51,21 +51,31 @@ This is the application. All the files from this folder are bundled into `dist/b
 
 #### Routes:
 
-```
-/\* => App {
-  / => FrontPage
-  /blog => BlogPage
-  /blog/tags(/:tags) => BlogPage
-  /blog/:post => BlogPage
-  /drones => DronePage
-  /team => TeamPage
-  /team/:year => TeamPage
-  /join => JoinPage
-  /sponsors => SponsorPage
-  /sponsors/:year => SponsorPage
-  /about => AboutPage
+The website uses `app/components/App.tsx` as root component. It contains the template with the Header, Footer and a place to inject the children specified in the `app/index.tsx` routes:
+
+<pre>
+/* => App childrens => {
+  / => <b>FrontPage</b>
+  /blog => <b>BlogPage</b>
+  /blog/tags(/:tags) => <b>BlogPage</b>
+  /blog/:post => <b>BlogPage</b>
+  /drones => <b>DronePage</b>
+  /team => <b>TeamPage</b>
+  /team/:year => <b>TeamPage</b>
+  /join => <b>JoinPage</b>
+  /sponsors => <b>SponsorPage</b>
+  /sponsors/:year => <b>SponsorPage</b>
+  /about => <b>AboutPage</b>
 }
-```
+</pre>
+
+ - `FrontPage` is the default route when no path is specified.
+ - `BlogPage` will handle the URL from `/blog/...` and show all posts or a single post based on the URL.
+ - `DronePage` is the show page for the drones created in Ascend NTNU.
+ - `TeamPage` displays the teams and each role in the group.
+ - `JoinPage` has info on how to apply to the team.
+ - `SponsorPage` is a hidden page just showing the sponsor component.
+ - `AboutPage` shows a timeline and more info about the group.
 
 ## Data
 
