@@ -56,16 +56,19 @@ The website uses `app/components/App.tsx` as root component. It contains the tem
 <pre>
 /* => App childrens => {
   / => <b>FrontPage</b>
+  /about => <b>AboutPage</b>
   /blog => <b>BlogPage</b>
   /blog/tags(/:tags) => <b>BlogPage</b>
   /blog/:post => <b>BlogPage</b>
+  /contact => <b>ContactPage</b>
+  /cv(/:key) => <b>CVPage</b>
   /drones => <b>DronePage</b>
+  /join => <b>JoinPage</b>
+  /missions => <b>MissionPage</b>
   /team => <b>TeamPage</b>
   /team/:year => <b>TeamPage</b>
-  /join => <b>JoinPage</b>
   /sponsors => <b>SponsorPage</b>
   /sponsors/:year => <b>SponsorPage</b>
-  /about => <b>AboutPage</b>
 }
 </pre>
 
