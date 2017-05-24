@@ -1,0 +1,1 @@
+This wiki is mostly for people struggling to make sense of the code made for the Ascend NTNU website.
